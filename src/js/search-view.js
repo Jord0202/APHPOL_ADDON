@@ -214,7 +214,6 @@
             <div class="aesp-searchview-col">
               <div class="aesp-searchview-col-title">Favoritos</div>
               <button type="button" class="aesp-searchview-clear" data-action="search-clear">Limpiar busqueda actual</button>
-              <span class="aesp-searchview-hint">Busqueda, filtros y agrupacion estilo Odoo.</span>
             </div>
           </div>
         </div>
