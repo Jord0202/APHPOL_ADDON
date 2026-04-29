@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "APHPOL",
+  "version": "0.1.3",
+  "description": "Planificar horario de clases en ACADEMICO ESPOL",
+  "icons": {
+    "16": "src/images/icon-16.png",
+    "32": "src/images/icon-32.png",
+    "48": "src/images/icon-48.png",
+    "128": "src/images/icon-128.png"
+  },
+  "action": {
+    "default_title": "APHPOL",
+    "default_icon": "src/images/icon-128.png"
+  },
+  "host_permissions": [
+    "https://www.academico.espol.edu.ec/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.academico.espol.edu.ec/UI/Registros/*"
+      ],
+      "css": [
+        "src/css/styles.css"
+      ],
+      "js": [
+        "src/js/scraper-service.js",
+        "src/js/courses-wizard.js",
+        "src/js/search-view.js",
+        "src/js/schedule-store.js",
+        "src/js/vendor/pdfmake.min.js",
+        "src/js/vendor/vfs_fonts.js",
+        "src/js/export-menu.js",
+        "src/js/shedule_inject.js",
+        "src/js/inject-ui.js",
+        "src/js/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
